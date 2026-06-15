@@ -32,7 +32,7 @@ CREATE TABLE if not exists Bookings (
 
     foreign key(user_id) references Users(user_id) on delete cascade,
     foreign key(match_id) references Matches(match_id) on delete cascade
-);
+);    
 
 
 
